@@ -1,0 +1,6 @@
+# Scripts do Windows precisam de quebra de linha CRLF.
+# Sem isso, o Git pode converter para LF e o .bat deixa de funcionar direito.
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.ps1  text eol=crlf
+*.md   text eol=lf

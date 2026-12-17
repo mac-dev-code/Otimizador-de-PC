@@ -1,0 +1,6 @@
+# Relatórios gerados pelo script (têm o nome do PC e do usuário)
+Relatorio-Otimizacao-*.txt
+
+# Lixo do Windows
+Thumbs.db
+desktop.ini
